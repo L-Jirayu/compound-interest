@@ -1,0 +1,2 @@
+Principal: 2000.00, Interest Rate: 0.25%, Years: 30, Compounds per year: 2, Total Amount: 2155.67, Status: >>> Total amount has increased from the principal <<<
+Principal: 2000.00, Interest Rate: 5.00%, Years: 30, Compounds per year: 2, Total Amount: 8799.58, Status: >>> Total amount has more than doubled the principal! <<<
