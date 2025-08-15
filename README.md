@@ -1,7 +1,7 @@
 # Compound Interest Calculation
 ## Concept
 
-Study about Go(Golang) Programming Language with Compound Interest Calculation and output result to .txt file</br>
+Study about Go (Golang) Programming Language with Compound Interest Calculation and output result to .txt file</br>
 
 ------------------------------------------------------------------------------------------
 
